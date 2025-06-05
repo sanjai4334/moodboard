@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 export default function Home() {
     const imageUrl = "https://picsum.photos/1920/1080";
 
-    const [quote, setQuote] = useState<String>("");
-    const [author, setAuthor] = useState<String>("");
+    const [quote, setQuote] = useState<string>("");
+    const [author, setAuthor] = useState<string>("");
     const [imageLoaded, setImageLoaded] = useState<boolean>(false);
 
     useEffect(() => {
